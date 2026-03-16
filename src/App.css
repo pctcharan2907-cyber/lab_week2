@@ -1,0 +1,19 @@
+.app-container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+}
+
+.dashboard-title {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* logo above the dashboard */
+.app-logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
